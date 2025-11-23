@@ -1,0 +1,135 @@
+footer{
+	position: relative;
+	padding: 80px 0;
+	background-color: $c9;
+	@media(max-width: 991px){
+		padding: 50px 0;
+	}
+	.grid{
+		display: flex;
+		justify-content: space-between;
+		color: #fff;
+		@media(max-width: 991px){
+			flex-direction: column;	
+			gap: 40px;
+		}
+		.item{
+			h3{
+				font-size: rem(20);
+				font-weight: 500;
+				margin-bottom: 20px;
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				&:before{
+					content: '';
+					width: 10px;
+					height: 3px;
+					background-color: $secundaria1;
+					display: block;
+				}
+			}
+			.logo{
+				text-transform: uppercase;
+				font-weight: 700;
+				color: $secundaria1;
+				font-size: rem(28);
+				margin-bottom: 30px;
+				display: inline-block;
+				span{
+					color: #fff;
+				}
+			}
+			ul{
+				padding-left: 20px;
+				a{
+					padding: 6px 0;
+					transition: 0.2s;
+					display: flex;
+					align-items: center;
+					gap: 5px;
+					&:hover{
+						color: $secundaria1;
+					}
+				}
+			}
+			li, p{
+				font-size: rem(15);
+				line-height: rem(22);
+				color: #fff;
+			}
+
+			.email{
+				font-size: rem(15);
+				margin-bottom: 40px;
+				display: inline-block;
+				margin-top: 25px;
+				transition: 0.2s;
+				&:hover{
+					color: $secundaria1;
+				}
+			}
+
+			.social{
+				display: flex;
+				align-items: center;
+				gap: 35px;
+				a{
+					svg{
+						max-width: 20px;
+						max-height: 20px;
+						fill: #fff;
+						transition: 0.2s;
+						width: 100%;
+					}
+					&:hover{
+						svg{
+							fill: $secundaria1;
+						}
+					}
+				}
+			}
+
+		}
+	}
+}
+
+.copy{
+	padding: 20px 0;
+	background-color: $c11;
+	color: #fff;
+	font-size: 14px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+
+.btn-whats-group{
+	background-color: $whatsapp;
+	color: #fff;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	text-transform: uppercase;
+	font-weight: 600;
+	line-height: 20px;
+	font-size: 15px;
+	position: fixed;
+	right: 15px;
+	bottom: 15px;
+	z-index: 99;
+	padding: 12px;
+	border-radius: 8px;
+	svg{
+		width: 30px;
+		height: auto;
+		fill: #fff;
+	}
+	@media(min-width: 992px){
+		transition: 0.2s;
+		&:hover{
+			background-color: darken($whatsapp, 10%);
+		}
+	}
+}

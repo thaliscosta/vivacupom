@@ -1,0 +1,224 @@
+.editor{
+	font-size: 18px;
+	letter-spacing: 0.1px;
+
+	&.editor-tax-loja{
+		font-size: 16px;
+	}
+
+	@media(max-width: 991px){
+		font-size: 16px;
+	}
+	img{
+		max-width: 100%;
+	}
+
+	p, ul, ol{
+		font-size: 1em;
+		line-height: 1.7em;
+		margin-bottom: 0.9em;
+		color: #353535;
+	}
+	
+	img{
+		padding: 30px 0;
+		max-width: 100%;
+		height: auto !important;
+		border-radius: 4px;
+	}
+	
+	iframe{
+		width: 100%;
+		height: 500px;
+		border-radius: 4px;
+		margin-top: 15px;
+		@media(max-width: 991px){
+			height: 240px;
+		}
+	}
+	
+	em{font-style: italic;}
+
+	b, strong{font-weight: 700}
+	a{text-decoration: underline;}
+	
+	ol, ul{
+		list-style-type: none; 
+		padding-left: 2em;
+		li{padding: 0.2em 0}
+	}    
+	ul li{
+		position: relative;      
+		color: #353535;      
+		&::before{
+			content: " ";
+			position: absolute;
+			width: 5px;
+			height: 5px;
+			border-radius: 100%;
+			background-color: #000;
+			top: 0.95em;
+			margin-top: -2.5px;
+			left: -20px;
+		}
+	}
+
+	h2, h3, h4, h5, h6{        
+		margin-bottom: 1rem;
+		margin-top: 2em;
+		font-weight: 600;
+		color: #353535;
+		&:first-child{margin-top: 0;}
+	}
+
+	h2{
+		margin-top: 2em;
+		font-size: rem(24);
+		line-height: rem(32);
+	}
+
+	h3{
+		font-size: rem(20);
+		line-height: rem(28);
+	}
+
+	h6{
+		font-weight: 600;
+		font-size: 1.28em;
+	}
+	
+	ol{
+		
+		li{
+			position: relative;            
+			list-style: disc;
+		}
+	}
+	
+	blockquote{
+		font-size: 1.2em;
+		padding: 0.5em 0 0 3em;
+		margin: 1.5em 0 1.5em 0.5em;
+		font-style: italic;
+	}
+	
+	.alignnone{
+		display: block;
+		margin: 1em 0 2em;
+	}
+	
+	.aligncenter{
+		display: block;
+		margin: 1em auto 1em;
+		.wp-caption-text{text-align: center;}
+	}
+	.alignright{
+		float: right;
+		margin: 1em 0 1em 1em;
+		max-width: 50%;
+	}
+	.alignleft{
+		float: left;
+		margin: 1em 1em 1em 0;
+		max-width: 50%;
+	}
+	
+	.wp-caption-text{
+		font-size: 0.725em;
+		line-height: 1.2em;
+		margin: 5px 0 0;
+	}
+	
+	.wp-caption{
+		max-width: 100%;
+		&.alignleft, &.alignright{max-width: 50%;}
+	}
+
+	.bloco-produto-artigo{
+		display: flex;
+		align-items: center;
+		gap: 25px;
+		padding: 30px 0;
+		@media(max-width: 991px){
+			gap: 10px;
+		}
+		img{
+			margin: 0;
+			padding: 0;
+			max-width: 200px;
+			height: auto;
+			object-fit: cover;
+			object-position: center;
+			border-radius: 4px;
+			@media(max-width: 991px){
+				max-width: 90px;
+			}
+		}
+
+		.bloco-produto-artigo-info{
+			@media(max-width: 991px){
+				width: 100%;	
+			}
+			.bloco-produto-artigo-info--nome{
+				font-size: rem(22);
+				line-height: rem(30);
+				font-weight: 500;
+				margin-bottom: 30px;
+				max-width: 90%;
+				@media(max-width: 991px){
+					margin-bottom: 15px;
+					font-size: 18px;	
+				}
+			}
+			.bloco-produto-artigo-info--btns{
+				display: flex;
+				align-items: center;
+				gap: 15px;
+				a{
+					text-decoration: none;
+				}
+				@media(max-width: 991px){
+					flex-direction: column;
+					gap: 10px;
+					a{
+						text-align: center;
+						width: 100%;
+					}
+				}
+			}
+		}
+	}
+
+	.bloco-editor-loja{
+		display: flex;
+		align-items: center;
+		gap: 30px;
+		background-color: $c2;
+		padding: 25px;
+		text-decoration: none;
+		border-radius: 4px;
+		margin-top: 30px;
+		@media(max-width: 991px){	
+			padding: 12px;
+		}
+		img{
+			max-width: 120px;
+			height: auto;
+			@media(max-width: 991px){
+				max-width: 90px;
+			}
+		}
+		h3{
+			margin-bottom: 0;
+			margin-top: 0;
+			font-size: 20px;
+			line-height: 30px;
+			font-weight: 500;
+			@media(max-width: 991px){
+				font-size: 15px;
+				line-height: 22px;
+			}
+		}
+	}
+	
+}

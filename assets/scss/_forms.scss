@@ -1,0 +1,65 @@
+.wpcf7{
+
+	form{
+		position: relative;
+	}
+
+	input, textarea, select{
+		height: 50px;
+		width: 100%;
+		padding: 0 22px;
+		margin-bottom: 15px;
+		border: 1px solid $c4;
+		border-radius: 2px;
+		font-weight: 500;
+	}
+
+	textarea{
+		height: 150px;
+		font-size: 1rem;
+		line-height: calc(1rem + 10px);
+		padding: 15px 22px;
+		resize: none;
+	}
+
+	input[type='submit']{
+		cursor: pointer;
+	}
+
+	.ajax-loader{display: none;}
+
+	.wpcf7-response-output{
+		border: none!important;
+		margin: 0!important;
+		padding: 0!important;
+	}
+
+	.wpcf7-not-valid-tip{
+		font-size: 13px;
+		margin-top: 5px;
+	}
+
+	.enviar{
+		display: flex;
+		justify-content: flex-end;
+		position: relative;
+		.wpcf7-spinner{
+			position: absolute;
+			right: 270px;
+			margin: 0;
+			top: 18px;
+		}
+		input{
+			background-color: $verde;
+			color: #fff;
+			padding: 12px 30px;
+			border-radius: 5px;
+			font-size: rem(18);
+			font-weight: 600;
+			white-space: nowrap;
+			text-transform: uppercase;
+			width: 250px;
+		}
+	}
+
+}

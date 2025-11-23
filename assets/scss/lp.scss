@@ -1,0 +1,80 @@
+#single-lp {
+    margin-top: 0;
+
+    * {
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .s-top {
+        padding: 80px 0;
+        @media(max-width: 991px){
+            padding: 35px 0;           
+        }
+
+        .logo {
+            text-align: center;
+            margin-bottom: 60px;
+            @media(max-width: 991px){
+                margin-bottom: 22px;       
+            }
+
+            img {
+                max-width: 350px;
+                height: auto;
+            }
+        }
+
+        .texto {
+            text-align: center;
+
+            h1,
+            p {
+                color: currentColor;
+            }
+
+            h1 {
+                font-size: 42px;
+                font-weight: 600;
+                margin-bottom: 50px;
+                @media(max-width: 991px){
+                    font-size: 30px;
+                    line-height: 38px;
+                    margin-bottom: 20px;
+                }
+            }
+
+            p {
+                font-size: 20px;
+                line-height: 28px;
+                margin-bottom: 40px;
+                @media(max-width: 991px){
+                    font-size: 16px;
+                    line-height: 26px;
+                    margin-bottom: 25px;
+                }
+            }
+
+            .btn {
+                display: inline-flex;
+            }
+        }
+
+    }
+
+
+    .s-cupons {
+        padding: 70px 0;
+        @media(max-width: 991px){
+            padding: 35px 0;
+        }
+    }
+
+}
+
+#single-lp+footer {
+    padding: 25px 0;
+    background-color: #1d1d1d;
+    text-align: center;
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+}

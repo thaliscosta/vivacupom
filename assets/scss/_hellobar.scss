@@ -1,0 +1,48 @@
+#hellobar{
+    position: fixed;
+    top: 80px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 99999;
+    .content{
+        padding: 15px 0;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        justify-content: center;
+        position: relative;
+        button{
+            position: absolute;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background-color: #000;
+            right: 0;
+            svg{
+                fill: #fff;
+                width: 22px;
+                height: auto;
+            }
+        }
+        .hellobar-text{
+            color: currentColor;
+            font-size: rem(20);
+            line-height: rem(28);
+        }
+    }
+    @media(max-width: 991px){
+        top: 70px;
+        .content{
+            padding: 10px 0;
+            justify-content: flex-start;
+            gap: 15px;
+            .hellobar-text{
+                font-size: 16px;
+                line-height: 22px;
+                max-width: 50%;
+            }
+        }
+    }
+}
+

@@ -1,0 +1,36 @@
+#wp-admin-bar-comments .ab-item,
+#menu-comments
+{
+	display: none!important;
+}
+
+
+#edittag{
+	max-width: 100%!important;
+}
+
+.label-bloco-admin{
+	background-color: #ffbb00;
+	color: #000;
+	font-weight: 500;
+	padding: 15px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+table.acf-table{
+	tr{
+		&:nth-child(odd){
+			.order{
+				background-color: #1d1d1d;
+				color: #fff;
+			}
+		}
+		&:nth-child(even){
+			.order{
+				background-color: #a3b745;
+				color: #fff;
+			}
+		}
+	}
+}

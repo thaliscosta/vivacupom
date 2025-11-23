@@ -1,0 +1,84 @@
+.form-busca-topo{
+	margin-bottom: 80px;
+	@media(max-width: 991px){
+		margin-bottom: 50px;
+	}
+	form{
+		box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+		border: 1px solid $c2;
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		background-color: #fff;
+		border-radius: 8px;
+		overflow: hidden;
+		input{
+			padding: 0 20px;
+			width: 100%;
+			height: 60px;
+			font-weight: 500;
+			&::placeholder{
+				color: $c5;
+			}
+		}
+		button{
+			background-color: #fff;
+			height: 50px;
+			width: 70px;
+			position: relative;
+			svg{
+				fill: $c6;
+				width: 25px;
+				height: auto;
+				transition: 0.2s;
+			}
+			&:hover{
+				svg{
+					fill: #000;
+				}
+			}
+		}
+	}
+}
+
+
+#busca{
+	padding: 80px 0;
+	@media(max-width: 991px){
+		padding: 60px 0;
+	}
+
+	.contagem{
+		font-size: rem(16);
+		font-weight: 500;
+		color: $c8;
+	}
+
+	.s-cupons-busca{
+		padding: 80px 0;
+		@media(max-width: 991px){
+			padding: 50px 0;
+		}
+		.grid{
+			display: grid;
+			grid-template-columns: repeat(4, 1fr);
+			gap: 20px;
+			@media(max-width: 991px){
+				grid-template-columns: 1fr;
+				gap: 15px;
+			}
+		}
+	}
+
+	.s-lojas-busca{
+		padding: 80px 0;
+		background-color: #fff;
+		@media(max-width: 991px){
+			padding: 50px 0;
+		}
+	}
+
+}
+
+

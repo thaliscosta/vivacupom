@@ -1,0 +1,92 @@
+#home{
+	padding-bottom: 100px;
+	
+	.s-top{
+		padding: 80px 0;
+
+		@media(max-width: 991px){
+			padding: 50px 0;
+		}
+
+		h1{
+			text-align: center;
+			margin-bottom: 40px;
+			font-weight: 600;
+			font-size: rem(28);
+			line-height: rem(30);
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 12px;
+			@media(max-width: 991px){
+				font-size: rem(22);
+				svg{
+					display: none;
+				}
+			}
+		}
+
+	}
+
+
+	.sidebar{
+
+		@media(max-width: 991px){
+			margin-top: 50px;
+		}
+
+		.ver-todas{
+			margin-top: 25px;
+			font-size: 14px;
+			text-align: center;
+			font-weight: 600;
+			&:hover{
+				text-decoration: underline;
+			}
+		}
+
+		.lojas{
+			margin-bottom: 50px;
+			.grid{
+				display: grid;
+				grid-template-columns: 1fr 1fr;
+				gap: 10px;
+				a{
+					background-color: #fff;
+					border: 1px solid $c2;
+					height: 50px;
+					border-radius: 5px;
+					padding: 5px;
+					@extend %center;
+					h3{
+						font-size: 14px;
+						font-weight: 500;
+					}
+				}
+			}
+		}
+
+		.categorias{
+			a{
+				border: 1px solid $c2;
+				background-color: #fff;
+				height: 40px;
+				border-radius: 5px;
+				padding: 0 20px;
+				margin-bottom: 5px;
+				display: flex;
+				align-items: center;
+				font-size: 14px;
+				font-weight: 500;
+				transition: 0.2s;
+				@media(min-width: 992px){
+					&:hover{
+						padding-left: 25px;
+					}
+				}
+			}
+		}
+
+	}
+
+}

@@ -1,0 +1,479 @@
+.btn-coupon {
+	&.btn-coupon-code {
+		position: relative;
+		// &:before{
+		// 	content: "";
+		// 	position: absolute;
+		// 	top: -5px;
+		// 	right: -28px;
+		// 	width: 40px;
+		// 	height: 55px;
+		// 	background: linear-gradient(36deg, #b1cea8, #c6e8b8 38%, #c9e0be 47%, #c0e1b3 51%, rgba(255, 255, 255, 0) 54%);
+		// 	transform: rotate(35deg);
+		// 	transform-origin: center center;
+		// 	border-radius: 6px 6px 3px 3px;
+		// 	z-index: 12;
+		// 	transition: all 0.3s ease-in-out;
+		// 	display: block;
+		// }
+	}
+}
+
+.cupom-item-grande {
+	display: flex;
+	align-items: center;
+	gap: 35px;
+	background-color: #fff;
+	border-radius: 8px;
+	padding: 20px 30px;
+	margin-bottom: 15px;
+	box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+	border: 1px solid $c2;
+	position: relative;
+
+	&.remove {
+		display: none !important;
+	}
+
+	.logo {
+		min-width: 120px;
+		img {
+			max-width: 120px;
+			max-height: 80px;
+		}
+		&.label {
+			@extend %center;
+			span {
+				font-size: rem(20);
+				font-weight: bold;
+				line-height: rem(38);
+				position: relative;
+				padding: 0 5px;
+				text-align: center;
+				&:before {
+					height: 4px;
+					width: 100%;
+					content: "";
+					position: absolute;
+					left: 0;
+					right: 0;
+					margin: 0 auto;
+					bottom: -10px;
+					background-color: $secundaria1;
+				}
+			}
+		}
+	}
+	.info {
+		align-items: center;
+		justify-content: space-between;
+		display: flex;
+		gap: 30px;
+		width: 100%;
+
+		.info-texto {
+			h3,
+			p,
+			a {
+				word-break: break-word;
+				overflow-wrap: break-word;
+				word-wrap: break-word;
+			}
+			h3 {
+				font-size: rem(18);
+				line-height: rem(28);
+				font-weight: 600;
+				margin-bottom: 20px;
+				&:hover {
+					text-decoration: underline;
+				}
+			}
+			p {
+				color: $c6;
+				font-size: rem(15);
+				line-height: rem(20);
+				margin-bottom: 15px;
+				&:hover {
+					text-decoration: underline;
+				}
+			}
+			span {
+				font-size: 13px;
+				font-weight: 500;
+			}
+		}
+		.info-btn {
+			.btn {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				padding: 15px 35px;
+				svg {
+					width: 20px;
+					height: auto;
+				}
+			}
+		}
+	}
+
+	&.cupom-item-pequeno {
+		flex-direction: column;
+		padding: 25px;
+		gap: 15px;
+		margin-bottom: 0;
+
+		.share {
+			width: 40px;
+			height: 40px;
+			border-radius: 40px;
+			background-color: $c1;
+			position: absolute;
+			right: 15px;
+			top: 15px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			transition: 0.2s;
+			svg {
+				fill: $c10;
+			}
+			&:hover {
+				background-color: $c2;
+			}
+		}
+
+		.logo {
+			min-height: 80px;
+			@extend %center;
+		}
+
+		.info {
+			flex-direction: column;
+			justify-content: space-between;
+			gap: 20px;
+			height: 100%;
+			.info-texto {
+				h3 {
+					font-size: rem(16);
+					line-height: rem(22);
+				}
+				p {
+					font-size: rem(14);
+					line-height: rem(20);
+				}
+			}
+			.info-btn {
+				width: 100%;
+				span {
+					font-size: 12px;
+					font-weight: 500;
+					margin-bottom: 18px;
+					display: block;
+				}
+				.btn {
+					display: flex;
+					justify-content: center;
+					align-items: center;
+					height: 50px;
+					width: 100%;
+				}
+			}
+		}
+	}
+
+	@media (max-width: 991px) {
+		flex-direction: column;
+		padding: 25px;
+		gap: 15px;
+
+		.logo {
+			min-height: 80px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+		.info {
+			flex-direction: column;
+			justify-content: space-between;
+			gap: 20px;
+			height: 100%;
+			.info-texto {
+				h3 {
+					font-size: rem(18);
+					line-height: rem(26);
+				}
+				p {
+					font-size: rem(14);
+					line-height: rem(20);
+				}
+			}
+			.info-btn {
+				width: 100%;
+				span {
+					font-size: 12px;
+					font-weight: 500;
+					margin-bottom: 18px;
+					display: block;
+				}
+				.btn {
+					display: flex;
+					justify-content: center;
+					align-items: center;
+					height: 50px;
+					width: 100%;
+				}
+			}
+		}
+	}
+}
+
+#pagina-cupons {
+	padding: 80px 0 100px 0;
+	.grid {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 20px;
+	}
+	@media (max-width: 991px) {
+		padding: 50px 0 70px 0;
+		.grid {
+			grid-template-columns: 1fr;
+			gap: 15px;
+		}
+	}
+
+	.paginacao {
+		display: flex;
+		justify-content: center;
+		gap: 4px;
+		width: 100%;
+		margin-top: 90px;
+		.page-numbers {
+			@extend %center;
+			padding: 8px 10px;
+			border-radius: 4px;
+			background-color: #fff;
+			font-weight: 500;
+			font-size: 15px;
+			box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+			transition: 0.2s;
+			&.current,
+			&:hover {
+				background-color: $secundaria1;
+			}
+		}
+	}
+}
+
+#cupom {
+	padding: 60px 0 80px 0;
+	@media (max-width: 991px) {
+		padding: 15px 0 50px 0;
+	}
+	.sidebar-cupom {
+		border: 1px solid $c2;
+		padding: 30px;
+		background-color: #fff;
+		border-radius: 8px;
+		box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+		height: 100%;
+		.logo {
+			display: flex;
+			justify-content: center;
+			img {
+				max-width: 180px;
+				height: auto;
+			}
+		}
+		.descricao {
+			font-size: 13px;
+			line-height: 20px;
+		}
+		@media (max-width: 991px) {
+			padding: 25px 15px;
+			.logo {
+				margin-bottom: 0;
+				img {
+					max-width: 150px;
+				}
+			}
+		}
+	}
+
+	.content {
+		border: 1px solid $c2;
+		padding: 30px;
+		background-color: #fff;
+		border-radius: 8px;
+		box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+		height: 100%;
+		h1 {
+			font-size: rem(26);
+			font-weight: 600;
+			color: $primaria1;
+			line-height: rem(34);
+			max-width: 75%;
+			margin-bottom: 30px;
+		}
+		.resumo {
+			font-size: rem(16);
+			line-height: rem(24);
+			margin-bottom: 30px;
+			display: block;
+		}
+
+		.box-img-produto {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			.imagem-produto {
+				img {
+					max-width: 320px;
+					height: auto;
+					box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+					border-radius: 5px;
+				}
+			}
+			@media (max-width: 991px) {
+				flex-direction: column;
+				.imagem-produto {
+					margin-top: 25px;
+					img {
+						max-width: 100%;
+					}
+				}
+			}
+		}
+
+		.btn {
+			padding: 18px 75px;
+			text-transform: uppercase;
+			display: inline-block;
+		}
+
+		&.content-categoria {
+			margin-top: 30px;
+			.titulo {
+				margin-bottom: 20px;
+			}
+		}
+		@media (max-width: 991px) {
+			padding: 15px;
+			margin-top: 15px;
+			height: auto;
+			h1 {
+				font-size: 18px;
+				line-height: 24px;
+				margin-bottom: 15px;
+				max-width: 100%;
+			}
+			.resumo {
+				font-size: 14px;
+				line-height: 22px;
+			}
+			.btn {
+				width: 100%;
+				padding: 18px 0;
+				text-align: center;
+			}
+		}
+	}
+
+	.mais-cupons {
+		margin-top: 40px;
+	}
+}
+
+.modal-codigo {
+	width: 500px;
+	border-radius: 8px;
+	background-color: #fff;
+	padding: 30px;
+	display: none;
+	@media (max-width: 991px) {
+		padding: 20px;
+	}
+	.topo {
+		display: flex;
+		align-items: center;
+		gap: 15px;
+		margin-bottom: 40px;
+		gap: 20px;
+		.off {
+			display: flex;
+			flex-direction: column;
+			gap: 8px;
+			text-align: center;
+			strong {
+				font-size: rem(20);
+			}
+			span {
+				font-size: rem(16);
+			}
+		}
+		h3 {
+			font-weight: 600;
+			font-size: rem(18);
+			line-height: rem(24);
+		}
+	}
+
+	.copiar-cupom {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		width: 100%;
+		border-radius: 8px;
+		border: 2px dashed $c4;
+		padding: 20px;
+		span {
+			font-weight: 600;
+			font-size: 20px;
+		}
+		a {
+			background-color: $verde;
+			color: #fff;
+			border-radius: 4px;
+			padding: 8px 12px;
+			font-size: 15px;
+			font-weight: 500;
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			svg {
+				width: 20px;
+				height: auto;
+				fill: #fff;
+			}
+		}
+		@media (max-width: 991px) {
+			flex-direction: column;
+			gap: 25px;
+		}
+	}
+}
+
+#categorias-cupom {
+	padding: 80px 0;
+	@media (max-width: 991px) {
+		padding: 50px 0;
+	}
+
+	.lista {
+		margin-top: 40px;
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: 10px;
+		a {
+			display: inline-block;
+			padding: 5px 0;
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+		@media (max-width: 991px) {
+			grid-template-columns: 1fr;
+		}
+	}
+}

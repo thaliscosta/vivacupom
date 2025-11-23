@@ -1,0 +1,32 @@
+# Arquivos temporários e cache
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.orig
+*.save
+
+# Cache e backups do WordPress
+wp-content/upgrade/
+wp-content/backup*/
+wp-content/cache/
+
+# Composer e Node
+vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Configurações do VS Code
+.vscode/
+*.code-workspace
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Banco de dados exportado
+*.sql
+*.sql.gz

@@ -1,0 +1,212 @@
+#loja-confiavel {
+  .s-top {
+    padding: 80px 0;
+    background-image: linear-gradient(180deg, #000 32.17%, #343434);
+
+    @media (max-width: 991px) {
+      padding: 50px 0;
+    }
+
+    .h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-weight: 600;
+      font-size: rem(28);
+      line-height: rem(37);
+      color: #fff;
+
+      @media (max-width: 991px) {
+        font-size: rem(22);
+      }
+
+      span {
+        font-size: rem(20);
+        line-height: rem(26);
+        font-weight: 500;
+      }
+    }
+
+    .form {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 80px;
+
+      form {
+        width: 420px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        input {
+          width: 100%;
+          background-color: #fff;
+          padding: 20px 30px;
+          border-radius: 40px;
+          box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+        }
+
+        .btn-box {
+          margin-top: 50px;
+          background: #18281b;
+          border: 3px solid #4d5b50;
+          width: 215px;
+          height: 215px;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          button {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            color: #fff;
+            font-size: rem(24);
+            line-height: rem(32);
+            text-transform: uppercase;
+            font-weight: 700;
+            background: linear-gradient(180deg, #44d852 0%, #31a943 47.6%, #3de256 100%);
+            transition: 0.2s;
+
+            &:hover {
+              background: linear-gradient(180deg, #38b144 0%, #20742d 47.6%, #38b144 100%);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .s-text {
+    padding: 60px 0;
+
+    h1 {
+      font-size: 34px;
+      line-height: 40px;
+      font-weight: bold;
+      color: $cor_padrao;
+      margin-bottom: 20px;
+    }
+  }
+}
+
+#template-loja-confiavel {
+  .barra-topo {
+    background: linear-gradient(180deg, #44d852 0%, #31a943 47.6%, #3de256 100%);
+    color: #fff;
+    font-size: rem(24);
+    padding: 30px 0;
+    font-weight: 500;
+  }
+
+  .show-results {
+    text-align: center;
+
+    &.disabled{
+      display: none;
+    }
+
+    h2 {
+      color: #fff;
+      font-size: rem(22);
+      font-weight: 500;
+    }
+
+    .btn-box{
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    a {
+      margin-bottom: 40px;
+      background: #18281b;
+      border: 3px solid #4d5b50;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      div {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        color: #fff;
+        font-size: rem(18);
+        line-height: rem(28);
+        text-transform: uppercase;
+        font-weight: 700;
+        background: linear-gradient(180deg, #44d852 0%, #31a943 47.6%, #3de256 100%);
+        transition: 0.2s;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        &:hover {
+          background: linear-gradient(180deg, #38b144 0%, #20742d 47.6%, #38b144 100%);
+        }
+      }
+    }
+  }
+
+  .s-results {
+    padding: 50px 0;
+    background-image: linear-gradient(180deg, #000 32.17%, #343434);
+
+    &.blur {
+      .result-item {
+        filter: blur(8px);
+      }
+    }
+
+    .result-item {
+      background-color: #000;
+      border: 1px solid #fff;
+      border-radius: 6px;
+      padding: 20px 15px;
+      margin-bottom: 10px;
+      color: #fff;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+
+      @media(max-width: 768px){
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 15px;
+      }
+
+      strong {
+        font-weight: 400;
+      }
+
+      div {
+        color: $verde;
+      }
+
+      span {
+        color: $c4;
+      }
+    }
+  }
+
+  .s-text {
+    padding: 50px 0;
+  }
+
+  .shop-coupons {
+    padding: 70px 0;
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+    @media(max-width: 991px){
+      padding: 50px 0;
+      .grid{
+          grid-template-columns: 1fr;
+      }
+    }
+  }
+}

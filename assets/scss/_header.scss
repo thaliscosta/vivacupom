@@ -1,0 +1,224 @@
+main {
+    margin-top: 80px;
+    @media (max-width: 991px) {
+        margin-top: 70px;
+    }
+    &.mt-hellobar {
+        margin-top: 110px;
+        @media (max-width: 991px) {
+            margin-top: 80px;
+        }
+    }
+}
+
+header {
+    background-color: $primaria1;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 99999;
+    @media (min-width: 992px) {
+        .top-site {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+            .logo {
+                font-weight: 700;
+                color: $secundaria1;
+                font-size: rem(27);
+                span {
+                    color: #fff;
+                }
+            }
+
+            ul {
+                display: flex;
+                align-items: center;
+                a {
+                    color: #fff;
+                    padding: 20px 25px;
+                    font-weight: 500;
+                    transition: 0.2s;
+                    &:hover {
+                        color: $secundaria1;
+                    }
+                }
+            }
+
+            nav {
+                display: flex;
+                align-items: center;
+                form {
+                    margin-left: 30px;
+                    background-color: #fff;
+                    border-radius: 5px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    border-radius: 2px;
+                    overflow: hidden;
+                    input {
+                        height: 45px;
+                        font-size: 14px;
+                        width: 0px;
+                        padding: 0;
+                        transition: 0.2s;
+                        &.active {
+                            padding: 0 15px;
+                            width: 180px;
+                        }
+                    }
+                    button {
+                        width: 50px;
+                        height: 45px;
+                        background-color: $secundaria1;
+                        transition: 0.2s;
+                        svg {
+                            width: 22px;
+                            fill: $primaria1;
+                            height: auto;
+                        }
+                        &:hover {
+                            background-color: darken($secundaria1, 8%);
+                        }
+                    }
+                }
+            }
+        }
+
+        .toggle-menu {
+            display: none;
+        }
+    }
+
+    @media (max-width: 991px) {
+        .top-site {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+            .logo {
+                font-weight: 700;
+                color: $secundaria1;
+                font-size: 21px;
+                span {
+                    color: #fff;
+                }
+            }
+        }
+
+        nav {
+            background-color: #000;
+            color: #fff;
+            display: block;
+            position: fixed;
+            width: 100%;
+            left: -100%;
+            top: 0;
+            bottom: 0;
+            padding: 80px 30px 30px 30px;
+            z-index: 9997;
+            -webkit-transition: all 0.4s ease;
+            -moz-transition: all 0.4s ease;
+            -ms-transition: all 0.4s ease;
+            -o-transition: all 0.4s ease;
+            transition: all 0.4s ease;
+
+            &.active {
+                opacity: 1;
+                left: 0;
+                & + .toggle-menu span {
+                    &.line1 {
+                        -moz-transform: rotate(45deg);
+                        -webkit-transform: rotate(45deg);
+                        -o-transform: rotate(45deg);
+                        -ms-transform: rotate(45deg);
+                        transform: rotate(45deg);
+                    }
+                    &.line2 {
+                        margin-top: -2px;
+                        -moz-transform: rotate(-45deg);
+                        -webkit-transform: rotate(-45deg);
+                        -o-transform: rotate(-45deg);
+                        -ms-transform: rotate(-45deg);
+                        transform: rotate(-45deg);
+                    }
+                    &.line3 {
+                        display: none;
+                    }
+                }
+            }
+            ul {
+                text-align: center;
+                a {
+                    padding: 15px 0;
+                    font-size: 18px;
+                    font-weight: 500;
+                    display: inline-block;
+                }
+            }
+
+            form {
+                margin-top: 25px;
+                background-color: #fff;
+                border-radius: 5px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                border-radius: 2px;
+                overflow: hidden;
+                input {
+                    height: 45px;
+                    font-size: 14px;
+                    width: 100%;
+                    padding: 0;
+                    padding: 0 15px;
+                }
+                button {
+                    width: 50px;
+                    height: 45px;
+                    background-color: $secundaria1;
+                    transition: 0.2s;
+                    svg {
+                        width: 22px;
+                        fill: $primaria1;
+                        height: auto;
+                    }
+                }
+            }
+        }
+        .toggle-menu {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            justify-content: center;
+            cursor: pointer;
+            width: 70px;
+            height: 70px;
+            z-index: 9999;
+            span {
+                display: block;
+                width: 28px;
+                height: 3px;
+                background: #fff;
+                -webkit-transition: all 0.4s ease;
+                -moz-transition: all 0.4s ease;
+                -ms-transition: all 0.4s ease;
+                -o-transition: all 0.4s ease;
+                transition: all 0.4s ease;
+
+                & + span {
+                    margin-top: 6px;
+                }
+            }
+        }
+    }
+}
+
+body.admin-bar {
+    header {
+        top: 32px;
+    }
+}

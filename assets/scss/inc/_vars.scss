@@ -1,0 +1,94 @@
+$fonte1: "Outfit", sans-serif;
+$fonte2: 'Edmondsans Regular';
+
+$whatsapp:#25D366;
+$facebook:#3b5999;
+$linkedin:#0077B5;
+$twitter:#55acee;
+$youtube:#cd201f;
+
+$cor_padrao: #000;
+
+$primaria1: #000;
+
+
+$secundaria1: #ffbb00;
+
+
+
+$c1: #f7f7f7;
+$c2: #e0e0e0;
+$c3: #c8c8c8;
+$c4: #aeaeae;
+$c5: #949494;
+$c6: #7d7d7d;
+$c7: #606060;
+$c8: #464646;
+$c9: #272727;
+$c10: #212121;
+$c11: #141414;
+
+
+$verde: #46c600;
+$amazon: #F7CA00;
+
+:root{
+	accent-color: $cor_padrao;
+}
+
+@function rem($pixels, $contexto: 16) 
+{
+	@return ($pixels / $contexto) * 1rem;
+}
+
+%center{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+%absolute_background{
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	content: '';
+}
+
+%background_config{
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+
+@keyframes rotation {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(359deg);
+	}
+}
+
+.rotation{
+	animation: rotation 10s infinite linear;
+}
+
+
+@keyframes jump {
+	0% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-10px);
+	}
+	100% {
+		transform: translateY(0);
+	}
+}
+
+.jump{
+	animation: jump 1.5s infinite;
+}
